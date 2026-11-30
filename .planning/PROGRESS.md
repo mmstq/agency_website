@@ -17,6 +17,7 @@
 | `/contact` | 🟡 | Web3Forms, email, and social profiles are live; Calendly and HQ destinations remain placeholders |
 | `/privacy` | ✅ | Native Digital Monolith layout |
 | `/terms` | ✅ | Native Digital Monolith layout |
+| `/interns/hashim`, `/interns/hamid` | 🟡 | Static pages for the two internship certificates. Production publication awaits the owner's push to `main`. |
 | 404 | ✅ | Interactive Three.js Ballpit with readability fallback |
 | Dedicated case studies | ⬜ | Case-study content remains folded into Portfolio |
 

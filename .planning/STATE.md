@@ -2,12 +2,14 @@
 
 ## Current Position
 
-**Date:** 2026-08-23
+**Date:** 2026-11-30
 **Milestone:** v1.0 Agency Website — Launch Readiness
-**Working on right now:** Selected Work project titles now stay fully visible across phone, tablet, and desktop widths.
-**Next likely:** Get visual acceptance on the latest Portfolio and Process interaction fixes, then resume acceptance of the six-card Services 3D system.
+**Working on right now:** The two internship certificate pages are prepared for the owner's push to `main`.
+**Next likely:** After the GitHub Pages deployment, verify both certificate URLs on `teamfalcon.in`. Then continue visual acceptance of Portfolio, Process, and Services.
 
 ## Most Recent Work (newest first)
+
+- 2026-11-30 (internship certificates) — Added static certificate pages at `/interns/hashim` and `/interns/hamid` with the approved certificate images, accessible text, and full-size image links. Both original images and links worked in the static export in Chrome at 390px and 1440px, with no horizontal overflow. Lint, TypeScript, and the production build passed. The pages are public when deployed and use `noindex` metadata for direct sharing. The existing GitHub Pages workflow deploys on a push to `main`.
 
 - 2026-08-23 (Selected Work title clipping) — Replaced the abrupt responsive title-size jumps with fluid phone/tablet sizing and widened the desktop copy allocation before the hover-carousel runway. Marhaba Auctions and Counsellor App now remain fully visible at every sampled width from 320px through 1517px while preserving the existing title scale at wide desktop sizes, the hover runway from 1100px, and zero document overflow. Focused ESLint, TypeScript, diff checks, and the 13-page static production build passed.
 
